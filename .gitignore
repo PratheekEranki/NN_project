@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE/system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime artifacts
+logs/
+uploaded_docs/
+plots/
+*.log
+
+# Temporary helpers
+_tmp_*.py

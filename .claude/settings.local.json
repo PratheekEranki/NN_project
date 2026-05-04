@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "PowerShell(& \"d:\\\\projects\\\\NN_project\\\\.venv\\\\Scripts\\\\python.exe\" -c \"import torch; print\\('PyTorch:', torch.__version__\\); print\\('CUDA available:', torch.cuda.is_available\\(\\)\\); print\\('CUDA version:', torch.version.cuda\\)\" 2>&1)"
+    ]
+  }
+}

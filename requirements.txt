@@ -1,0 +1,35 @@
+# RAG Academic QA System — Dependencies
+# COMP/EECE 7/8740 Neural Networks | University of Memphis
+#
+# Install with:  pip install -r requirements.txt
+ 
+# Core ML
+torch>=2.0.0
+transformers>=4.38.0
+sentence-transformers>=2.6.0
+accelerate>=0.27.0          # required for device_map="auto"
+ 
+# 4-bit quantization (reduces Mistral-7B from 16 GB → ~5-6 GB VRAM)
+bitsandbytes>=0.41.0
+ 
+# Vector search
+faiss-cpu>=1.7.4          # use faiss-gpu if you have CUDA
+ 
+# PDF parsing
+pymupdf>=1.23.0           # import as: import fitz
+ 
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0
+ 
+# Web search
+ddgs>=9.0.0             # replaces duckduckgo-search (renamed)
+
+# Web UI
+gradio==6.14.0          # keep aligned with app.py message-style chatbot format
+pandas>=1.5.0           # for displaying evaluation_results.csv
+
+# (Next step — Generation)
+accelerate>=0.27.0      # needed for large HF models
+langchain>=0.1.0        # optional orchestration
+llama-index>=0.10.0     # optional orchestration
